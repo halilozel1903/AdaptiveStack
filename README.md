@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/halilozel1903/AdaptiveStack/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/AdaptiveStack/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <img src="https://img.shields.io/badge/Swift-6.2-F05138?logo=swift&logoColor=white" alt="Swift 6.2">
+  <img src="https://img.shields.io/badge/Swift-6.2%2B-F05138?logo=swift&logoColor=white" alt="Swift 6.2 or newer">
   <img src="https://img.shields.io/badge/iPadOS-17%2B-000000?logo=apple" alt="iPadOS 17+">
   <img src="https://img.shields.io/badge/macOS-14%2B-000000?logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/SPM-compatible-brightgreen" alt="Swift Package Manager">
@@ -30,7 +30,7 @@ AdaptiveStack(selection: $selection, columns: $columns) {
 
 ## Screenshots
 
-Captured by CI from *Atlas*, the example project tracker, on macOS 26 and on an iPad Pro 13-inch simulator with iPadOS 26.
+Captured by CI from *Atlas*, the example project tracker, on macOS 27 and on an iPad Pro 13-inch simulator with iPadOS 27.
 
 | Mac: every column | Mac: inspector hidden |
 | :---: | :---: |
@@ -69,7 +69,7 @@ Or add it to `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/halilozel1903/AdaptiveStack", from: "1.0.0")
+    .package(url: "https://github.com/halilozel1903/AdaptiveStack", from: "1.1.0")
 ]
 ```
 
@@ -234,7 +234,7 @@ Launch with `-screenshot full`, `-screenshot collapsed` (iPad) or `-screenshot i
 
 ## Requirements
 
-- Xcode 26 or later (Swift 6.2 toolchain)
+- Xcode 26 or later (Swift 6.2 or newer); built and tested with Xcode 27 and Swift 6.4
 - iPadOS 17+ (also runs on iOS 17+ as a navigation stack), macOS 14+
 
 ## Contributing
