@@ -302,11 +302,11 @@ struct TaskInspector: View {
         Form {
             Section("Status") {
                 LabeledContent("Status") {
-                    Label(task.status.title, systemImage: task.status.symbol)
+                    ValueLabel(title: task.status.title, symbol: task.status.symbol)
                         .foregroundStyle(task.status.color)
                 }
                 LabeledContent("Priority") {
-                    Label(task.priority.title, systemImage: task.priority.symbol)
+                    ValueLabel(title: task.priority.title, symbol: task.priority.symbol)
                         .foregroundStyle(task.priority.color)
                 }
                 if !task.checklist.isEmpty {
@@ -355,6 +355,22 @@ struct TaskInspector: View {
 }
 
 // MARK: - Components
+
+/// An icon and a value on one line. A `Label` here wraps while the inspector slides in, and the form keeps the
+/// height it measured then.
+struct ValueLabel: View {
+    let title: String
+    let symbol: String
+
+    var body: some View {
+        HStack(spacing: 6) {
+            Image(systemName: symbol)
+            Text(title)
+        }
+        .fixedSize()
+        .accessibilityElement(children: .combine)
+    }
+}
 
 struct Avatar: View {
     let person: Person

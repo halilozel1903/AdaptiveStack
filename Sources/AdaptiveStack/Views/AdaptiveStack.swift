@@ -98,13 +98,14 @@ where SidebarID: Hashable & Codable & Sendable, ItemID: Hashable & Codable & Sen
         )
 
         return NavigationSplitView(columnVisibility: visibility) {
+            // The width goes last, so the column reads it directly.
             sidebar
+                .toolbar(removing: .sidebarToggle)
                 .navigationSplitViewColumnWidth(
                     min: policy.sidebarWidth.minimum,
                     ideal: policy.sidebarWidth.ideal,
                     max: policy.sidebarWidth.maximum
                 )
-                .toolbar(removing: .sidebarToggle)
         } content: {
             content
                 .navigationSplitViewColumnWidth(
